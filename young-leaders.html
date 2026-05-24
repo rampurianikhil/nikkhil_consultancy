@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Believe Programme | Nikkhil R Rampuria — For Students</title>
+  <meta name="description" content="A one-on-one programme for Class 11 & 12 students in Kolkata & Mumbai — not career advice, but something deeper. Building confidence, self-belief, and clarity in young people who are capable of far more than they think." />
+  <meta name="author" content="Nikkhil R Rampuria" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nikkhilrampuria.pages.dev/young-leaders" />
+  <meta property="og:title" content="The Believe Programme | Nikkhil R Rampuria" />
+  <meta property="og:description" content="For students who doubt themselves more than they should. Not career advice — one-on-one sessions to build confidence and self-belief." />
+  <meta property="og:url" content="https://nikkhilrampuria.pages.dev/young-leaders" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --maroon: #2a0d10;
+      --maroon-mid: #5a1520;
+      --gold: #c9a84c;
+      --gold-light: #e8d5a0;
+      --cream: #f5f0e8;
+      --white: #ffffff;
+      --text: #2a1208;
+      --muted: #8a7060;
+      --border: #e2d5c0;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Inter', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--text); overflow-x: hidden; background: var(--white); -webkit-font-smoothing: antialiased; }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(42,13,16,0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+      padding: 0 5%;
+      height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-brand { font-family: var(--serif); font-size: 1rem; color: var(--gold); text-decoration: none; letter-spacing: 0.3px; }
+    .nav-back { font-size: 0.8rem; color: rgba(255,255,255,0.5); text-decoration: none; display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+    .nav-back:hover { color: var(--gold); }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background: var(--maroon);
+      display: flex; align-items: center;
+      padding: 120px 5% 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background:
+        radial-gradient(ellipse at 10% 50%, rgba(201,168,76,0.07) 0%, transparent 60%),
+        radial-gradient(ellipse at 90% 20%, rgba(90,21,32,0.5) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-inner { max-width: 780px; position: relative; z-index: 1; }
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.3);
+      padding: 0.35rem 0.9rem;
+      border-radius: 100px;
+      margin-bottom: 2rem;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 800;
+      color: var(--cream);
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: rgba(245,240,232,0.65);
+      line-height: 1.8;
+      max-width: 580px;
+      margin-bottom: 2.5rem;
+    }
+    .hero-cta {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: var(--gold);
+      color: var(--maroon);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .hero-cta:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .hero-note {
+      display: block;
+      margin-top: 1rem;
+      font-size: 0.78rem;
+      color: rgba(245,240,232,0.3);
+    }
+
+    /* SECTIONS */
+    section { padding: 90px 5%; }
+    .sec-inner { max-width: 1100px; margin: 0 auto; }
+    .sec-label {
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .sec-title {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 700;
+      color: var(--maroon);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .sec-sub {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 600px;
+    }
+
+    /* TRUTH SECTION */
+    #truth { background: var(--cream); }
+    .truth-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 3rem;
+      align-items: start;
+    }
+    .truth-left p {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      color: #4a2a1a;
+      margin-bottom: 1.25rem;
+    }
+    .truth-left p strong { color: var(--maroon); font-weight: 700; }
+    .truth-quotes { display: flex; flex-direction: column; gap: 1rem; }
+    .truth-quote {
+      background: var(--white);
+      border-left: 3px solid var(--gold);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    /* NOT THIS / THIS */
+    #what { background: var(--white); }
+    .what-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-top: 3rem;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .what-col { background: var(--white); padding: 2.5rem; }
+    .what-col.dark { background: var(--maroon); }
+    .what-col-label {
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; margin-bottom: 1.5rem;
+      color: var(--muted);
+    }
+    .what-col.dark .what-col-label { color: rgba(201,168,76,0.6); }
+    .what-item {
+      display: flex; gap: 0.75rem; align-items: flex-start;
+      margin-bottom: 1rem; font-size: 0.95rem; line-height: 1.6;
+      color: var(--muted);
+    }
+    .what-col.dark .what-item { color: rgba(245,240,232,0.65); }
+    .what-item-icon { flex-shrink: 0; margin-top: 2px; font-size: 1rem; }
+
+    /* HOW IT WORKS */
+    #how { background: var(--cream); }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
+    .step {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      position: relative;
+    }
+    .step-num {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: rgba(201,168,76,0.25);
+      line-height: 1;
+      margin-bottom: 0.75rem;
+    }
+    .step h3 { font-size: 1rem; font-weight: 700; color: var(--maroon); margin-bottom: 0.5rem; }
+    .step p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+
+    /* WHO */
+    #who { background: var(--white); }
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 3rem; align-items: start; }
+    .who-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+    .who-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--maroon); margin-bottom: 1rem; }
+    .who-list { list-style: none; }
+    .who-list li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: #4a2a1a;
+      display: flex; gap: 0.6rem; align-items: flex-start;
+      line-height: 1.5;
+    }
+    .who-list li:last-child { border-bottom: none; }
+    .who-list li::before { content: '→'; color: var(--gold); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+    /* NIKKHIL NOTE */
+    #nikkhil-note { background: var(--maroon); }
+    .note-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .note-inner .sec-title { color: var(--cream); }
+    .note-body {
+      font-size: 1.05rem;
+      color: rgba(245,240,232,0.7);
+      line-height: 1.9;
+      margin-top: 1.5rem;
+      text-align: left;
+    }
+    .note-body p { margin-bottom: 1.25rem; }
+    .note-body strong { color: var(--cream); }
+    .note-sig {
+      margin-top: 2rem;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--gold);
+      text-align: right;
+    }
+
+    /* CONTACT */
+    #contact { background: var(--cream); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; margin-top: 2rem; align-items: start; }
+    .contact-info h3 { font-family: var(--serif); font-size: 1.6rem; color: var(--maroon); margin-bottom: 1rem; line-height: 1.3; }
+    .contact-info p { color: var(--muted); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.5rem; }
+    .contact-detail {
+      display: flex; align-items: center; gap: 0.75rem;
+      font-size: 0.9rem; color: #4a2a1a; margin-bottom: 0.75rem;
+    }
+    .contact-detail a { color: var(--maroon); font-weight: 600; text-decoration: none; }
+    .contact-detail a:hover { color: var(--gold); }
+
+    /* FORM */
+    .form-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem;
+    }
+    .form-box h3 { font-size: 1.1rem; font-weight: 700; color: var(--maroon); margin-bottom: 1.5rem; }
+    .field { margin-bottom: 1.25rem; }
+    .field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 0.75rem 1rem;
+      border: 1px solid var(--border); border-radius: 8px;
+      font-family: var(--sans); font-size: 0.95rem; color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold); }
+    .field textarea { height: 110px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .btn-send {
+      width: 100%; padding: 0.9rem;
+      background: var(--maroon); color: var(--gold);
+      font-family: var(--sans); font-size: 0.95rem; font-weight: 700;
+      border: none; border-radius: 8px; cursor: pointer;
+      transition: all 0.2s; letter-spacing: 0.5px;
+    }
+    .btn-send:hover { background: var(--maroon-mid); transform: translateY(-1px); }
+
+    /* WHATSAPP */
+    .wa-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 999;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #25d366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: transform 0.2s;
+      text-decoration: none;
+    }
+    .wa-float:hover { transform: scale(1.1); }
+
+    /* FOOTER */
+    footer {
+      background: var(--maroon);
+      padding: 2rem 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-brand { font-family: var(--serif); font-size: 0.95rem; color: var(--gold); }
+    footer p { font-size: 0.78rem; color: rgba(255,255,255,0.3); }
+    footer a { color: rgba(201,168,76,0.7); text-decoration: none; font-size: 0.8rem; }
+    footer a:hover { color: var(--gold); }
+
+    /* REVEAL */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .truth-grid, .what-grid, .who-grid, .contact-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .what-grid { border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-brand">NRR Consultancy</a>
+  <a href="/" class="nav-back">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Back to main site
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">The Believe Programme</div>
+    <h1>Most students don't need more advice.<br/>They need someone who <em>believes</em> in them.</h1>
+    <p class="hero-sub">
+      A one-on-one programme for Class 11 & 12 students — not career guidance, not stream selection, not tutoring. Something more fundamental: helping a young person discover that they are capable of far more than they currently believe.
+    </p>
+    <a href="#contact" class="hero-cta">
+      Start the conversation
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <span class="hero-note">For students and parents in Kolkata & Mumbai</span>
+  </div>
+</section>
+
+<!-- THE HONEST TRUTH -->
+<section id="truth">
+  <div class="sec-inner">
+    <div class="sec-label reveal">The Honest Truth</div>
+    <h2 class="sec-title reveal">The pressure is real.<br/>But the doubt is louder.</h2>
+    <div class="truth-grid">
+      <div class="truth-left reveal">
+        <p>
+          At 16 or 17, a student is expected to have life figured out. Which stream to pick. Which college to target. What career to build. What their "passion" is. All while managing boards, parents' expectations, and the constant noise of comparison.
+        </p>
+        <p>
+          Most students in this stage aren't confused about <strong>what to do</strong>. They're afraid they're not <strong>good enough to do it</strong>. That fear — not lack of direction — is what holds them back.
+        </p>
+        <p>
+          No amount of career counselling fixes that. What fixes it is someone sitting with them, listening without judgement, and helping them see themselves clearly — maybe for the first time.
+        </p>
+      </div>
+      <div class="truth-quotes reveal reveal-delay-2">
+        <div class="truth-quote">"I don't know what I'm good at. Everyone else seems to have a plan."</div>
+        <div class="truth-quote">"My parents want one thing, my friends are doing something else. I just go along."</div>
+        <div class="truth-quote">"I have ideas but I'm scared they're stupid. What if I pick wrong and waste everything?"</div>
+        <div class="truth-quote">"I feel like I'm falling behind and I don't even know behind what."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT THIS IS / ISN'T -->
+<section id="what">
+  <div class="sec-inner">
+    <div class="sec-label reveal">What This Is</div>
+    <h2 class="sec-title reveal">Not advice. Not guidance.<br/>A shift in how they see themselves.</h2>
+    <div class="what-grid reveal">
+      <div class="what-col">
+        <div class="what-col-label">This is NOT</div>
+        <div class="what-item"><span class="what-item-icon">✗</span> Career counselling or stream selection advice</div>
+        <div class="what-item"><span class="what-item-icon">✗</span> A tutoring or academic support programme</div>
+        <div class="what-item"><span class="what-item-icon">✗</span> A motivational talk or one-time session</div>
+        <div class="what-item"><span class="what-item-icon">✗</span> Telling a student what to do with their life</div>
+        <div class="what-item"><span class="what-item-icon">✗</span> Generic "follow your passion" advice</div>
+        <div class="what-item"><span class="what-item-icon">✗</span> A quick fix or magic formula</div>
+      </div>
+      <div class="what-col dark">
+        <div class="what-col-label">This IS</div>
+        <div class="what-item"><span class="what-item-icon" style="color:#c9a84c">✓</span> One-on-one conversations — honest, no judgment</div>
+        <div class="what-item"><span class="what-item-icon" style="color:#c9a84c">✓</span> Helping a student understand their own strengths clearly</div>
+        <div class="what-item"><span class="what-item-icon" style="color:#c9a84c">✓</span> Breaking the habit of self-doubt and comparison</div>
+        <div class="what-item"><span class="what-item-icon" style="color:#c9a84c">✓</span> Building the confidence to make decisions and own them</div>
+        <div class="what-item"><span class="what-item-icon" style="color:#c9a84c">✓</span> Giving them a framework to think for themselves</div>
+        <div class="what-item"><span class="what-item-icon" style="color:#c9a84c">✓</span> Leaving them with belief that they didn't have before</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="sec-inner">
+    <div class="sec-label reveal">How It Works</div>
+    <h2 class="sec-title reveal">Structured sessions.<br/>Real conversations.</h2>
+    <p class="sec-sub reveal">A fixed programme — 3 or 5 sessions depending on where the student is. Every session builds on the last.</p>
+    <div class="steps">
+      <div class="step reveal reveal-delay-1">
+        <div class="step-num">01</div>
+        <h3>The First Conversation</h3>
+        <p>No agenda, no forms. Just an honest conversation to understand where the student actually is — what they think, what they fear, what they want but haven't said out loud.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-num">02</div>
+        <h3>Clarity Sessions</h3>
+        <p>Working through the noise — separating what the student actually believes from what they've been told to believe. Identifying real strengths, not just academic scores.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-num">03</div>
+        <h3>Building Belief</h3>
+        <p>The final sessions focus on confidence — making decisions, owning them, and leaving with a mindset that doesn't collapse under pressure or comparison.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IS THIS FOR -->
+<section id="who">
+  <div class="sec-inner">
+    <div class="sec-label reveal">Who This Is For</div>
+    <h2 class="sec-title reveal">The student who is capable<br/>of more than they know.</h2>
+    <div class="who-grid">
+      <div class="who-card reveal reveal-delay-1">
+        <h3>This is for the student who...</h3>
+        <ul class="who-list">
+          <li>Feels stuck between what they want and what others expect</li>
+          <li>Compares themselves to everyone and feels behind</li>
+          <li>Has ideas but is afraid to say them out loud</li>
+          <li>Is smart, but doesn't believe it yet</li>
+          <li>Freezes when asked "what do you want to do?"</li>
+          <li>Needs someone to talk to who isn't family or a teacher</li>
+        </ul>
+      </div>
+      <div class="who-card reveal reveal-delay-2">
+        <h3>This is for the parent who...</h3>
+        <ul class="who-list">
+          <li>Sees their child struggling but doesn't know how to reach them</li>
+          <li>Wants guidance beyond "study hard and pick a stream"</li>
+          <li>Knows their child is capable but watching them shrink</li>
+          <li>Wants their child to have conviction, not just compliance</li>
+          <li>Is looking for someone neutral their child will actually open up to</li>
+          <li>Believes confidence matters as much as marks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NIKKHIL'S NOTE -->
+<section id="nikkhil-note">
+  <div class="sec-inner">
+    <div class="note-inner">
+      <div class="sec-label reveal" style="color:rgba(201,168,76,0.6)">A Note from Nikkhil</div>
+      <h2 class="sec-title reveal" style="color:var(--cream)">Why I'm doing this.</h2>
+      <div class="note-body reveal">
+        <p>I spent 8 years building a business from ₹25 Crore to ₹150 Crore. In that journey, the one thing that separated the people who grew from the people who stayed stuck wasn't skill or intelligence. It was <strong>belief in themselves</strong>.</p>
+        <p>I've seen grown adults — smart, experienced people — held back by the same self-doubt that most students feel at 16. The earlier you address it, the more of your life you get to live without that weight.</p>
+        <p>I'm not a therapist and this isn't therapy. But I've sat with enough people — in boardrooms and in my own head — to know what it looks like when someone doesn't believe they're enough. And I know what changes when they finally do.</p>
+        <p>If you know a student who needs this — <strong>send them my way</strong>. No sales pitch, no pressure. We'll just talk first.</p>
+      </div>
+      <div class="note-sig reveal">— Nikkhil R Rampuria</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="sec-inner">
+    <div class="sec-label reveal">Get In Touch</div>
+    <h2 class="sec-title reveal">Let's start with<br/>a conversation.</h2>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>No commitment. No pressure. Just a call to see if this is the right fit.</h3>
+        <p>Reach out however feels easiest. If you're a parent — tell me a little about your child. If you're a student — just say hello. We'll take it from there.</p>
+        <div class="contact-detail">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12.27 19.79 19.79 0 0 1 1.44 3.7 2 2 0 0 1 3.41 1.5h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.77-1.77a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+          <a href="https://wa.me/917003170978">WhatsApp: +91 70031 70978</a>
+        </div>
+        <div class="contact-detail">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <a href="mailto:rampurianikhil@gmail.com">rampurianikhil@gmail.com</a>
+        </div>
+        <div class="contact-detail">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          Kolkata &amp; Mumbai, India
+        </div>
+      </div>
+
+      <div class="form-box reveal reveal-delay-2">
+        <h3>Send a message</h3>
+        <form method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="34e29cc7-8bfc-4a53-821c-9e44691feb63" />
+          <input type="hidden" name="subject" value="New enquiry — The Believe Programme" />
+          <input type="hidden" name="redirect" value="https://nikkhilrampuria.pages.dev/thankyou.html" />
+          <div class="form-row">
+            <div class="field"><label>Your Name</label><input type="text" name="name" placeholder="Your name" required /></div>
+            <div class="field"><label>You Are</label>
+              <select name="enquirer">
+                <option value="" disabled selected>Select one</option>
+                <option>A Parent</option>
+                <option>A Student</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label>Email</label><input type="email" name="email" placeholder="your@email.com" required /></div>
+          <div class="field"><label>Phone / WhatsApp</label><input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" /></div>
+          <div class="field"><label>Tell me a little about the situation</label><textarea name="message" placeholder="What's going on? What does the student need? Even a few lines helps..."></textarea></div>
+          <button type="submit" class="btn-send">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/917003170978?text=Hi%20Nikkhil%2C%20I%27m%20interested%20in%20the%20Young%20Leaders%20Programme." target="_blank" rel="noopener" class="wa-float" title="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="28" height="28">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand">Nikkhil R Rampuria Consultancy</div>
+    <p style="margin-top:4px">Kolkata &amp; Mumbai, India</p>
+  </div>
+  <div style="text-align:right">
+    <a href="/">← Main Website</a>
+    <p style="margin-top:4px">© 2026 NRR Consultancy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+/* Reveal on scroll */
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Nikkhil R Rampuria | Business Consultant</title>
+  <meta name="description" content="Business consultant helping enterprises scale. ₹25Cr to ₹150Cr growth. Advisory · AI · Team · Marketing." />
+
+  <!-- OG for sharing this card -->
+  <meta property="og:title" content="Nikkhil R Rampuria | Business Consultant" />
+  <meta property="og:description" content="Helped scale a business from ₹25Cr to ₹150Cr. Now helping enterprises do the same — Advisory, AI, Team & Marketing." />
+  <meta property="og:url" content="https://nikkhilrampuria.pages.dev/card" />
+  <meta property="og:type" content="profile" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --maroon: #5a1520;
+      --maroon-dark: #2a0d10;
+      --gold: #c9a84c;
+      --gold-light: #e8d5a0;
+      --cream: #f5f0e8;
+      --text: #1a0a0c;
+    }
+
+    html, body {
+      min-height: 100%;
+      background: var(--maroon-dark);
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+      background:
+        radial-gradient(ellipse at 20% 20%, rgba(201,168,76,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 80%, rgba(90,21,32,0.6) 0%, transparent 60%),
+        var(--maroon-dark);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(160deg, #3a1018 0%, #2a0d10 60%, #1e0a0d 100%);
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(201,168,76,0.1);
+      position: relative;
+    }
+
+    /* Top gold accent line */
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* Subtle pattern */
+    .card::after {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 220px; height: 220px;
+      background: radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Header */
+    .card-header {
+      padding: 2.5rem 2rem 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .monogram {
+      width: 72px;
+      height: 72px;
+      background: linear-gradient(135deg, var(--gold) 0%, #9a7820 100%);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--maroon-dark);
+      margin-bottom: 1.25rem;
+      letter-spacing: 1px;
+      box-shadow: 0 8px 24px rgba(201,168,76,0.25);
+    }
+
+    .name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--cream);
+      line-height: 1.2;
+      margin-bottom: 0.35rem;
+      letter-spacing: 0.3px;
+    }
+
+    .title {
+      font-size: 0.85rem;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+    }
+
+    .location {
+      font-size: 0.8rem;
+      color: rgba(245,240,232,0.45);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .location svg { flex-shrink: 0; }
+
+    /* Divider */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,168,76,0.2), transparent);
+      margin: 0 2rem;
+    }
+
+    /* Stat strip */
+    .stats {
+      display: flex;
+      padding: 1.25rem 2rem;
+      gap: 0;
+    }
+
+    .stat {
+      flex: 1;
+      text-align: center;
+      position: relative;
+    }
+
+    .stat + .stat::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 15%; bottom: 15%;
+      width: 1px;
+      background: rgba(201,168,76,0.2);
+    }
+
+    .stat-value {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold);
+      display: block;
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 0.68rem;
+      color: rgba(245,240,232,0.45);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      display: block;
+      margin-top: 0.2rem;
+    }
+
+    /* Services */
+    .services {
+      padding: 0 2rem 1.5rem;
+    }
+
+    .services-label {
+      font-size: 0.68rem;
+      color: rgba(245,240,232,0.35);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.75rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      color: rgba(245,240,232,0.75);
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 100px;
+      padding: 0.3rem 0.75rem;
+      font-weight: 500;
+    }
+
+    /* Action buttons */
+    .actions {
+      padding: 0 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.875rem 1.25rem;
+      border-radius: 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #fff;
+    }
+
+    .btn-whatsapp:hover { background: #20bd5a; transform: translateY(-1px); }
+
+    .btn-email {
+      background: rgba(255,255,255,0.07);
+      color: var(--cream);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .btn-email:hover { background: rgba(255,255,255,0.11); transform: translateY(-1px); }
+
+    .btn-website {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.35);
+    }
+
+    .btn-website:hover { background: rgba(201,168,76,0.08); transform: translateY(-1px); }
+
+    /* Footer */
+    .card-footer {
+      padding: 1rem 2rem 1.5rem;
+      border-top: 1px solid rgba(201,168,76,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .firm-name {
+      font-size: 0.72rem;
+      color: rgba(245,240,232,0.3);
+      letter-spacing: 0.5px;
+    }
+
+    .partner-badge {
+      font-size: 0.68rem;
+      color: rgba(201,168,76,0.5);
+      text-align: right;
+    }
+
+    /* Save contact prompt */
+    .save-hint {
+      text-align: center;
+      font-size: 0.72rem;
+      color: rgba(245,240,232,0.25);
+      padding: 0 2rem 1.25rem;
+      letter-spacing: 0.3px;
+    }
+
+    @media (max-width: 380px) {
+      .name { font-size: 1.45rem; }
+      .card-header { padding: 2rem 1.5rem 1.25rem; }
+      .stats, .services, .actions { padding-left: 1.5rem; padding-right: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <div class="monogram">NR</div>
+      <div class="name">Nikkhil R Rampuria</div>
+      <div class="title">Business Consultant</div>
+      <div class="location">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="rgba(245,240,232,0.4)" stroke-width="2.5">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+          <circle cx="12" cy="9" r="2.5"/>
+        </svg>
+        Kolkata &amp; Mumbai, India
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-value">₹150Cr</span>
+        <span class="stat-label">Revenue Scaled</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">8 Yrs</span>
+        <span class="stat-label">Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">6x</span>
+        <span class="stat-label">Growth Track</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="services" style="padding-top:1.25rem">
+      <div class="services-label">What I do</div>
+      <div class="tags">
+        <span class="tag">Business Advisory</span>
+        <span class="tag">Team Management</span>
+        <span class="tag">AI Integration</span>
+        <span class="tag">Marketing Efficiency</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a href="https://wa.me/917003170978?text=Hi%20Nikkhil%2C%20I%20came%20across%20your%20consultancy%20and%20would%20like%20to%20connect." class="btn btn-whatsapp" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="18" height="18">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        WhatsApp Me
+      </a>
+      <a href="mailto:rampurianikhil@gmail.com?subject=Business%20Enquiry%20%7C%20NRR%20Consultancy" class="btn btn-email">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        Send an Email
+      </a>
+      <a href="https://nikkhilrampuria.pages.dev" class="btn btn-website" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        View Full Website
+      </a>
+    </div>
+
+    <div class="save-hint">Tap WhatsApp to connect instantly</div>
+
+    <div class="card-footer">
+      <div class="firm-name">NRR Consultancy</div>
+      <div class="partner-badge">Divya Rampuria<br/>Wealth Advisory</div>
+    </div>
+  </div>
+</body>
+</html>

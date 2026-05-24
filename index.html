@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikkhil R Rampuria Consultancy | Business Advisory, AI & Team Management — Kolkata & Mumbai</title>
+  <meta name="description" content="Nikkhil R Rampuria Consultancy offers expert business advisory, team management, AI integration, and marketing efficiency services for enterprises in Kolkata, Mumbai, and across India. 8 years of experience. ₹25Cr to ₹150Cr growth track record." />
+  <meta name="keywords" content="business consultancy Kolkata, business consultant Mumbai, AI integration India, team management consultant, marketing efficiency, business advisory Kolkata, NRR Consultancy, Nikkhil Rampuria, management consultant India" />
+  <meta name="author" content="Nikkhil R Rampuria" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nikkhilrampuria.pages.dev/" />
+  <meta name="google-site-verification" content="FfJ3kRIwjUl94iZjkqYXk4WoXTYVbMSAGxNk8yiykXM" />
+
+  <!-- Open Graph (for WhatsApp, LinkedIn previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nikkhilrampuria.pages.dev/" />
+  <meta property="og:title" content="Nikkhil R Rampuria Consultancy | Business Advisory & AI — Kolkata & Mumbai" />
+  <meta property="og:description" content="Expert business advisory, team management, AI integration, and marketing efficiency for enterprises. Based in Kolkata & Mumbai. 8 years, ₹150Cr growth experience." />
+  <meta property="og:url" content="https://nikkhilrampuria.pages.dev/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nikkhil R Rampuria Consultancy" />
+  <meta name="twitter:description" content="Business advisory, AI integration & team management. ₹25Cr to ₹150Cr growth track record." />
+  <meta property="og:site_name" content="Nikkhil R Rampuria Consultancy" />
+
+  <!-- Local Business Structured Data (helps Google show you for location searches) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Nikkhil R Rampuria Consultancy",
+    "founder": "Nikkhil R Rampuria",
+    "url": "https://nikkhilrampuria.pages.dev",
+    "email": "rampurianikhil@gmail.com",
+    "telephone": "+917003170978",
+    "description": "Business advisory, team management, AI integration, and marketing efficiency consulting for enterprises across India.",
+    "areaServed": ["Kolkata", "Mumbai", "India"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kolkata",
+      "addressRegion": "West Bengal",
+      "addressCountry": "IN"
+    },
+    "sameAs": ["https://linkedin.com/in/nikkhilrampuria"],
+    "serviceType": ["Business Advisory", "Team Management", "AI Integration", "Marketing Efficiency"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #3a0c10;
+      --navy-dark: #2a0d10;
+      --blue: #7a1e2e;
+      --blue-bright: #c9a84c;
+      --purple: #a04030;
+      --white: #ffffff;
+      --offwhite: #f5f0e8;
+      --text: #2a1208;
+      --muted: #8a7060;
+      --border: #e2d5c0;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Inter', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); line-height: 1.6; color: var(--text); overflow-x: hidden; background: var(--white); -webkit-font-smoothing: antialiased; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      padding: 0 6%; height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(42, 13, 16, 0.95); backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .nav-brand { text-decoration: none; }
+    .nav-brand-name { font-family: var(--serif); font-size: 16px; color: #fff; display: block; line-height: 1.2; }
+    .nav-brand-sub { font-size: 9.5px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 13px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #fff; }
+    .nav-cta { background: var(--blue-bright) !important; color: #fff !important; padding: 8px 20px; border-radius: 4px; font-size: 13px !important; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative; height: 100vh; min-height: 600px;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--navy-dark); overflow: hidden;
+    }
+    #three-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+    .hero-content {
+      position: relative; z-index: 2; text-align: center;
+      padding: 0 20px; max-width: 780px;
+    }
+    .hero-name {
+      font-family: var(--serif); font-size: clamp(15px, 2vw, 20px);
+      color: rgba(255,255,255,0.45); letter-spacing: 0.12em;
+      text-transform: uppercase; margin-bottom: 18px; font-weight: 400;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--blue-bright); border: 1px solid rgba(201,168,76,0.35);
+      padding: 7px 16px; border-radius: 20px; margin-bottom: 28px;
+      backdrop-filter: blur(4px); background: rgba(201,168,76,0.08);
+    }
+    .hero-badge::before { content: ''; width: 6px; height: 6px; background: var(--blue-bright); border-radius: 50%; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.4); } }
+    .hero h1 {
+      font-family: var(--serif); font-size: clamp(38px, 6vw, 76px); font-weight: 800;
+      line-height: 1.08; color: #fff; letter-spacing: -0.02em; margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--blue-bright); }
+    .hero-sub { font-size: 17px; color: rgba(255,255,255,0.55); margin-bottom: 12px; }
+    .hero-loc { font-size: 13px; letter-spacing: 0.08em; color: rgba(255,255,255,0.35); text-transform: uppercase; margin-bottom: 44px; }
+    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-glow {
+      background: var(--blue-bright); color: #1a0808; padding: 14px 32px;
+      border-radius: 4px; font-size: 14px; font-weight: 700; text-decoration: none;
+      letter-spacing: 0.03em; transition: all 0.25s;
+      box-shadow: 0 0 24px rgba(201,168,76,0.45);
+    }
+    .btn-glow:hover { background: #e2c06e; box-shadow: 0 0 40px rgba(201,168,76,0.65); transform: translateY(-2px); }
+    .btn-outline-white {
+      border: 1.5px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.8);
+      padding: 14px 32px; border-radius: 4px; font-size: 14px; font-weight: 600;
+      text-decoration: none; letter-spacing: 0.03em; transition: all 0.25s;
+    }
+    .btn-outline-white:hover { border-color: rgba(255,255,255,0.6); color: #fff; transform: translateY(-2px); }
+    .scroll-hint {
+      position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+      z-index: 2; color: rgba(255,255,255,0.3); font-size: 12px; letter-spacing: 0.1em;
+      text-transform: uppercase; display: flex; flex-direction: column; align-items: center; gap: 8px;
+      animation: bounce 2s ease-in-out infinite;
+    }
+    @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
+    .scroll-hint::after { content: ''; width: 1px; height: 40px; background: linear-gradient(to bottom, rgba(255,255,255,0.3), transparent); }
+
+    /* ── SECTIONS COMMON ── */
+    section { padding: 96px 6%; }
+    .sec-label {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--blue); font-weight: 700; margin-bottom: 14px;
+    }
+    .sec-label::before { content: ''; width: 20px; height: 2px; background: var(--blue); }
+    .sec-title { font-family: var(--serif); font-size: clamp(28px, 3.5vw, 44px); font-weight: 800; color: var(--navy); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 16px; }
+    .sec-sub { color: var(--muted); font-size: 16px; line-height: 1.8; max-width: 520px; margin-bottom: 56px; }
+
+    /* ── REVEAL ── */
+    .reveal { opacity: 0; transform: translateY(36px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* ── AI SHOWCASE ── */
+    #ai { background: var(--navy-dark); }
+    #ai .sec-label { color: var(--blue-bright); }
+    #ai .sec-label::before { background: var(--blue-bright); }
+    #ai .sec-title { color: #fff; }
+    #ai .sec-sub { color: rgba(255,255,255,0.5); }
+    .ai-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .ai-card {
+      border-radius: 12px; overflow: hidden; position: relative;
+      height: 240px; cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.3s ease;
+      transform-style: preserve-3d;
+    }
+    .ai-card:hover { box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+    .ai-card-bg { position: absolute; inset: 0; }
+    .ai-card-pattern { position: absolute; inset: 0; opacity: 0.15; }
+    .ai-card-content {
+      position: absolute; inset: 0; padding: 28px 24px;
+      display: flex; flex-direction: column; justify-content: flex-end;
+      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);
+    }
+    .ai-card-icon { font-size: 28px; margin-bottom: 10px; }
+    .ai-card-title { color: #fff; font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+    .ai-card-sub { color: rgba(255,255,255,0.6); font-size: 12.5px; line-height: 1.5; }
+
+    /* Gradients per card */
+    .ai-1 .ai-card-bg { background: linear-gradient(135deg, #2a0d10 0%, #5a1828 50%, #8b2635 100%); }
+    .ai-2 .ai-card-bg { background: linear-gradient(135deg, #2a1800 0%, #6a3a10 50%, #c9a84c 100%); }
+    .ai-3 .ai-card-bg { background: linear-gradient(135deg, #2a0d10 0%, #6a1a28 50%, #a03040 100%); }
+    .ai-4 .ai-card-bg { background: linear-gradient(135deg, #2a1800 0%, #7a4a10 50%, #c9a84c 100%); }
+    .ai-5 .ai-card-bg { background: linear-gradient(135deg, #2a0d10 0%, #521828 50%, #8b2635 100%); }
+    .ai-6 .ai-card-bg { background: linear-gradient(135deg, #2a1800 0%, #6a4018 50%, #e2c06e 100%); }
+
+    /* SVG patterns */
+    .hex-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V17L28 1l28 16v33z' fill='none' stroke='white' stroke-width='1'/%3E%3C/svg%3E"); }
+    .circuit-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M10 40h20M50 40h20M40 10v20M40 50v20' stroke='white' stroke-width='1.5' fill='none'/%3E%3Ccircle cx='40' cy='40' r='4' fill='white'/%3E%3Ccircle cx='10' cy='40' r='2' fill='white'/%3E%3Ccircle cx='70' cy='40' r='2' fill='white'/%3E%3Ccircle cx='40' cy='10' r='2' fill='white'/%3E%3Ccircle cx='40' cy='70' r='2' fill='white'/%3E%3C/svg%3E"); }
+    .dots-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='5' cy='5' r='1.5' fill='white'/%3E%3Ccircle cx='20' cy='5' r='1.5' fill='white'/%3E%3Ccircle cx='35' cy='5' r='1.5' fill='white'/%3E%3Ccircle cx='5' cy='20' r='1.5' fill='white'/%3E%3Ccircle cx='20' cy='20' r='1.5' fill='white'/%3E%3Ccircle cx='35' cy='20' r='1.5' fill='white'/%3E%3Ccircle cx='5' cy='35' r='1.5' fill='white'/%3E%3Ccircle cx='20' cy='35' r='1.5' fill='white'/%3E%3Ccircle cx='35' cy='35' r='1.5' fill='white'/%3E%3C/svg%3E"); }
+    .grid-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 0h40v40H0z' fill='none' stroke='white' stroke-width='0.5'/%3E%3C/svg%3E"); }
+    .wave-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='20'%3E%3Cpath d='M0 10 Q25 0 50 10 Q75 20 100 10' fill='none' stroke='white' stroke-width='1'/%3E%3C/svg%3E"); background-size: 100px 20px; }
+    .tri-pattern { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52'%3E%3Cpolygon points='30,2 58,50 2,50' fill='none' stroke='white' stroke-width='1'/%3E%3C/svg%3E"); }
+
+    /* ── BOOKS ── */
+    #books { background: var(--offwhite); }
+    .bookshelf {
+      display: flex; gap: 48px; justify-content: center;
+      align-items: flex-end; perspective: 1200px;
+      padding: 40px 0 60px;
+    }
+    .book-wrap { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+    .book {
+      width: 130px; height: 190px; position: relative;
+      transform-style: preserve-3d;
+      transform: rotateY(-28deg) rotateX(4deg);
+      transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+      cursor: pointer;
+    }
+    .book:hover { transform: rotateY(-12deg) rotateX(4deg) scale(1.07) translateY(-8px); }
+    .book-front {
+      position: absolute; inset: 0;
+      background: var(--bk-color);
+      border-radius: 0 3px 3px 0;
+      display: flex; flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 16px;
+      box-shadow: inset -5px 0 10px rgba(0,0,0,0.25);
+      color: #fff;
+    }
+    .book-front-label { font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; }
+    .book-front-title { font-family: var(--serif); font-size: 16px; line-height: 1.3; font-weight: 700; }
+    .book-front-year { font-size: 11px; opacity: 0.5; }
+    .book::before {
+      content: '';
+      position: absolute; left: -30px; width: 30px; height: 100%;
+      background: var(--bk-spine);
+      transform: rotateY(-90deg);
+      transform-origin: right center;
+      border-radius: 2px 0 0 2px;
+    }
+    .book::after {
+      content: '';
+      position: absolute; right: -3px; top: 3px; bottom: 3px;
+      width: 5px;
+      background: repeating-linear-gradient(to right, #d8d8d8, #f0f0f0 1px, #d8d8d8 2px);
+      border-radius: 0 2px 2px 0;
+    }
+    .book-1 { --bk-color: #5a1520; --bk-spine: #3a0d14; animation: float1 3.5s ease-in-out infinite; }
+    .book-2 { --bk-color: #9a7820; --bk-spine: #705810; animation: float1 4s ease-in-out infinite 0.4s; }
+    .book-3 { --bk-color: #3a1810; --bk-spine: #280f08; animation: float1 3.8s ease-in-out infinite 0.8s; }
+    .book-4 { --bk-color: #c9a84c; --bk-spine: #a88030; animation: float1 4.2s ease-in-out infinite 1.2s; }
+    @keyframes float1 { 0%,100% { transform: rotateY(-28deg) rotateX(4deg) translateY(0); } 50% { transform: rotateY(-28deg) rotateX(4deg) translateY(-10px); } }
+    .book-label { font-size: 12px; color: var(--muted); text-align: center; max-width: 110px; line-height: 1.4; }
+
+    /* ── CLIENTS ── */
+    #clients { background: var(--white); }
+    .clients-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .flip-card { perspective: 1100px; height: 400px; cursor: pointer; }
+    .flip-inner {
+      width: 100%; height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+    }
+    .flip-card:hover .flip-inner { transform: rotateY(180deg); }
+    .flip-front, .flip-back {
+      position: absolute; inset: 0; border-radius: 14px;
+      backface-visibility: hidden; padding: 44px 36px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .flip-front { background: var(--navy-dark); border: 1px solid rgba(255,255,255,0.08); }
+    .flip-back { background: var(--blue); transform: rotateY(180deg); }
+    .client-tag { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blue-bright); font-weight: 700; margin-bottom: 16px; display: block; }
+    .client-name { font-family: var(--serif); font-size: 28px; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+    .client-industry { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.6; }
+    .client-hover-hint { font-size: 11px; color: rgba(255,255,255,0.25); letter-spacing: 0.06em; }
+    .client-back-label { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 16px; display: block; }
+    .client-back-title { font-family: var(--serif); font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 20px; }
+    .client-back-body { font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1.75; flex: 1; }
+    .client-engagements { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+    .engagement-pill {
+      font-size: 11.5px; color: rgba(255,255,255,0.9);
+      background: rgba(255,255,255,0.15); padding: 6px 12px;
+      border-radius: 4px; width: fit-content;
+    }
+
+    /* ── SERVICES ── */
+    #services { background: var(--offwhite); }
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .believe-card {
+      margin-top: 2px;
+      background: var(--navy-dark);
+      border: 1px solid rgba(201,168,76,0.25);
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 2rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .believe-card:hover { background: #3a1018; }
+    .believe-num { font-family: var(--serif); font-size: 2rem; font-weight: 700; color: rgba(201,168,76,0.25); line-height: 1; }
+    .believe-content h3 { font-size: 1.2rem; font-weight: 700; color: var(--blue-bright); margin-bottom: 6px; }
+    .believe-content p { color: rgba(245,240,232,0.55); font-size: 13.5px; line-height: 1.7; max-width: 680px; }
+    .believe-tag {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid rgba(201,168,76,0.25);
+      color: var(--blue-bright);
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 1px; text-transform: uppercase;
+      padding: 0.5rem 1rem; border-radius: 100px;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    @media (max-width: 768px) {
+      .believe-card { grid-template-columns: 1fr; gap: 1rem; padding: 28px 24px; }
+      .believe-tag { width: fit-content; }
+    }
+    .svc-card { background: var(--offwhite); padding: 40px 32px; transition: background 0.2s; }
+    .svc-card:hover { background: var(--white); }
+    .svc-num { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--blue); margin-bottom: 18px; }
+    .svc-card h3 { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 10px; line-height: 1.3; }
+    .svc-card p { color: var(--muted); font-size: 13.5px; line-height: 1.7; }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--navy-dark); }
+    #contact .sec-label { color: var(--blue-bright); }
+    #contact .sec-label::before { background: var(--blue-bright); }
+    #contact .sec-title { color: #fff; }
+    #contact .sec-sub { color: rgba(255,255,255,0.5); }
+    .contact-inner { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start; }
+    .contact-links { display: flex; flex-direction: column; gap: 0; }
+    .contact-link {
+      display: flex; align-items: center; gap: 16px;
+      padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+      text-decoration: none; color: rgba(255,255,255,0.7);
+      transition: color 0.2s; font-size: 14.5px;
+    }
+    .contact-link:first-child { border-top: 1px solid rgba(255,255,255,0.08); }
+    .contact-link:hover { color: var(--blue-bright); }
+    .cl-icon {
+      width: 40px; height: 40px; background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1); border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px; flex-shrink: 0;
+    }
+    .cl-lbl { font-size: 10px; color: rgba(255,255,255,0.35); display: block; margin-bottom: 2px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .cl-val { font-weight: 500; color: rgba(255,255,255,0.8); }
+    .contact-form-box { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); padding: 44px 40px; border-radius: 8px; }
+    .contact-form-box h3 { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 28px; font-family: var(--serif); }
+    form { display: flex; flex-direction: column; gap: 16px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: flex; flex-direction: column; }
+    label { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 6px; }
+    input, textarea, select {
+      background: rgba(255,255,255,0.06); border: 1.5px solid rgba(255,255,255,0.1);
+      color: #fff; padding: 12px 14px; font-size: 14px;
+      font-family: var(--sans); border-radius: 5px; width: 100%;
+      transition: border-color 0.2s; outline: none; appearance: none;
+    }
+    input:focus, textarea:focus, select:focus { border-color: var(--blue-bright); background: rgba(74,158,255,0.06); }
+    input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.25); }
+    textarea { resize: vertical; min-height: 110px; }
+    select option { background: #0f2240; }
+    .btn-send {
+      background: var(--blue-bright); color: #1a0808; border: none;
+      padding: 14px; border-radius: 5px; font-size: 14px; font-weight: 700;
+      font-family: var(--sans); cursor: pointer; letter-spacing: 0.03em;
+      transition: all 0.2s; box-shadow: 0 0 20px rgba(201,168,76,0.35);
+    }
+    .btn-send:hover { background: #e2c06e; box-shadow: 0 0 36px rgba(201,168,76,0.55); transform: translateY(-1px); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #1e0a0c; padding: 32px 6%;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .footer-brand { font-family: var(--serif); font-size: 15px; color: rgba(255,255,255,0.7); }
+    .footer-loc { font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.06em; margin-top: 3px; }
+    footer p { color: rgba(255,255,255,0.25); font-size: 13px; }
+
+    /* ── ABOUT ── */
+    #about { background: var(--offwhite); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .about-card { padding: 48px 44px; border: 1px solid var(--border); background: var(--white); }
+    .about-card-dark { background: var(--navy-dark); border-color: rgba(255,255,255,0.07); }
+    .about-person-role { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 8px; }
+    .about-card-dark .about-person-role { color: var(--blue-bright); }
+    .about-person-name { font-family: var(--serif); font-size: 28px; font-weight: 800; color: var(--navy); margin-bottom: 28px; line-height: 1.15; }
+    .about-card-dark .about-person-name { color: #fff; }
+    .about-card p { color: var(--muted); font-size: 15.5px; line-height: 1.85; margin-bottom: 18px; }
+    .about-card-dark p { color: rgba(255,255,255,0.65); }
+    .about-card p strong { color: var(--text); font-weight: 600; }
+    .about-card-dark p strong { color: rgba(255,255,255,0.9); }
+    .cred-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+    .cred-pills span { font-size: 12px; background: var(--offwhite); border: 1px solid var(--border); padding: 7px 14px; border-radius: 3px; color: var(--text); font-weight: 500; }
+    .cred-pills-dark span { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.1); color: rgba(255,255,255,0.75); }
+    .about-divider { width: 36px; height: 2px; background: var(--blue-bright); margin-bottom: 28px; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 999;
+      width: 56px; height: 56px; background: #25d366; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+    }
+    .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.6); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .ai-grid { grid-template-columns: repeat(2, 1fr); }
+      .clients-grid, .services-grid { grid-template-columns: 1fr; }
+      .services-grid { gap: 0; }
+      .bookshelf { flex-wrap: wrap; gap: 32px; }
+      .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+      .form-row { grid-template-columns: 1fr; }
+      nav ul { display: none; }
+    }
+    @media (max-width: 600px) {
+      .ai-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <span class="nav-brand-name">Nikkhil R Rampuria</span>
+    <span class="nav-brand-sub">Consultancy</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#clients">Clients</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="nav-cta">Talk to Us</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="three-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-name">Nikkhil Rampuria</div>
+    <div class="hero-badge">AI-Powered Business Consultancy</div>
+    <h1>Where <span>Intelligence</span><br/>meets Execution.</h1>
+    <p class="hero-sub">Advisory · Team Management · AI Integration · Marketing Efficiency · The Believe Programme</p>
+    <p class="hero-loc">Kolkata &amp; Mumbai, India</p>
+    <div class="hero-btns">
+      <a href="#clients" class="btn-glow">See Our Clients</a>
+      <a href="#contact" class="btn-outline-white">Get in Touch</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<!-- AI SHOWCASE -->
+<section id="ai">
+  <div class="sec-label reveal">AI-Driven Solutions</div>
+  <h2 class="sec-title reveal">Every engagement is<br/>intelligence-first.</h2>
+  <p class="sec-sub reveal">We apply AI across all areas of consultancy — from market analysis and team performance to content systems and procurement signals.</p>
+
+  <div class="ai-grid">
+    <div class="ai-card ai-1 reveal reveal-delay-1">
+      <div class="ai-card-bg"></div>
+      <div class="ai-card-pattern hex-pattern"></div>
+      <div class="ai-card-content">
+        <div class="ai-card-icon">&#9670;</div>
+        <div class="ai-card-title">Strategic Intelligence</div>
+        <div class="ai-card-sub">AI-assisted decision mapping for leadership teams</div>
+      </div>
+    </div>
+    <div class="ai-card ai-2 reveal reveal-delay-1">
+      <div class="ai-card-bg"></div>
+      <div class="ai-card-pattern circuit-pattern"></div>
+      <div class="ai-card-content">
+        <div class="ai-card-icon">&#9685;</div>
+        <div class="ai-card-title">Team Performance AI</div>
+        <div class="ai-card-sub">Behavioural patterns, bottleneck detection, output optimization</div>
+      </div>
+    </div>
+    <div class="ai-card ai-3 reveal reveal-delay-2">
+      <div class="ai-card-bg"></div>
+      <div class="ai-card-pattern dots-pattern"></div>
+      <div class="ai-card-content">
+        <div class="ai-card-icon">&#9881;</div>
+        <div class="ai-card-title">Process Automation</div>
+        <div class="ai-card-sub">Eliminating repetitive work with intelligent workflows</div>
+      </div>
+    </div>
+    <div class="ai-card ai-4 reveal reveal-delay-1">
+      <div class="ai-card-bg"></div>
+      <div class="ai-card-pattern wave-pattern"></div>
+      <div class="ai-card-content">
+        <div class="ai-card-icon">&#9650;</div>
+        <div class="ai-card-title">Marketing Intelligence</div>
+        <div class="ai-card-sub">Content systems, distribution automation, ROI tracking</div>
+      </div>
+    </div>
+    <div class="ai-card ai-5 reveal reveal-delay-2">
+      <div class="ai-card-bg"></div>
+      <div class="ai-card-pattern grid-pattern"></div>
+      <div class="ai-card-content">
+        <div class="ai-card-icon">&#128202;</div>
+        <div class="ai-card-title">Market Signals</div>
+        <div class="ai-card-sub">Real-time data intelligence for procurement and trading decisions</div>
+      </div>
+    </div>
+    <div class="ai-card ai-6 reveal reveal-delay-3">
+      <div class="ai-card-bg"></div>
+      <div class="ai-card-pattern tri-pattern"></div>
+      <div class="ai-card-content">
+        <div class="ai-card-icon">&#128161;</div>
+        <div class="ai-card-title">AI Onboarding</div>
+        <div class="ai-card-sub">Setting up and training teams to work with AI daily</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="sec-label reveal">What We Do</div>
+  <h2 class="sec-title reveal">Five areas of practice.</h2>
+  <p class="sec-sub reveal">From enterprise leadership to the next generation — structured guidance across every stage of ambition.</p>
+  <div class="services-grid">
+    <div class="svc-card reveal reveal-delay-1">
+      <div class="svc-num">01</div>
+      <h3>Business Advisory</h3>
+      <p>Strategic clarity for leaders making complex decisions. We cut through noise and give you a clear view of where to move and why.</p>
+    </div>
+    <div class="svc-card reveal reveal-delay-2">
+      <div class="svc-num">02</div>
+      <h3>Team Management</h3>
+      <p>Team problems are usually structure problems. We audit your systems, then redesign how your people plan, execute, and communicate.</p>
+    </div>
+    <div class="svc-card reveal reveal-delay-2">
+      <div class="svc-num">03</div>
+      <h3>AI Integration</h3>
+      <p>Practical AI for daily operations. We identify where it saves the most time, then implement and train your team to use it.</p>
+    </div>
+    <div class="svc-card reveal reveal-delay-3">
+      <div class="svc-num">04</div>
+      <h3>Marketing Efficiency</h3>
+      <p>Content systems that run consistently. Distribution, tracking, and creative output — all structured so results become repeatable.</p>
+    </div>
+  </div>
+
+  <!-- THE BELIEVE PROGRAMME — separate highlighted row -->
+  <div class="believe-card reveal" onclick="window.location.href='/young-leaders.html'">
+    <div class="believe-num">05</div>
+    <div class="believe-content">
+      <h3>The Believe Programme</h3>
+      <p>For students who doubt themselves more than they should. Not career advice — something deeper. One-on-one sessions to help young people find their confidence, trust their instincts, and believe they are capable of far more than they think.</p>
+    </div>
+    <a href="/young-leaders.html" class="believe-tag">
+      Students Programme ↗
+    </a>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="books">
+  <div style="text-align:center;">
+    <div class="sec-label reveal" style="justify-content:center;">Knowledge &amp; Expertise</div>
+    <h2 class="sec-title reveal" style="text-align:center;">Built on deep thinking.</h2>
+    <p class="sec-sub reveal" style="margin: 0 auto 56px; text-align:center;">Every recommendation we make is grounded in frameworks developed across years of working inside complex businesses.</p>
+  </div>
+  <div class="bookshelf reveal">
+    <div class="book-wrap">
+      <div class="book book-1">
+        <div class="book-front">
+          <span class="book-front-label">NRR Consultancy</span>
+          <span class="book-front-title">Business Strategy &amp; Advisory</span>
+          <span class="book-front-year">2026</span>
+        </div>
+      </div>
+      <span class="book-label">Strategic Advisory</span>
+    </div>
+    <div class="book-wrap">
+      <div class="book book-2">
+        <div class="book-front">
+          <span class="book-front-label">NRR Consultancy</span>
+          <span class="book-front-title">AI at Work: Practical Integration</span>
+          <span class="book-front-year">2026</span>
+        </div>
+      </div>
+      <span class="book-label">AI Integration</span>
+    </div>
+    <div class="book-wrap">
+      <div class="book book-3">
+        <div class="book-front">
+          <span class="book-front-label">NRR Consultancy</span>
+          <span class="book-front-title">Team Architecture &amp; Systems</span>
+          <span class="book-front-year">2026</span>
+        </div>
+      </div>
+      <span class="book-label">Team Management</span>
+    </div>
+    <div class="book-wrap">
+      <div class="book book-4">
+        <div class="book-front">
+          <span class="book-front-label">NRR Consultancy</span>
+          <span class="book-front-title">Marketing Systems That Scale</span>
+          <span class="book-front-year">2026</span>
+        </div>
+      </div>
+      <span class="book-label">Marketing Efficiency</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sec-label reveal">The People Behind It</div>
+  <h2 class="sec-title reveal">Experience you can measure.<br/>Expertise you can trust.</h2>
+  <p class="sec-sub reveal">Every engagement is led by people who have operated inside real businesses — not just advised from the outside.</p>
+
+  <div class="about-grid">
+
+    <!-- Nikkhil -->
+    <div class="about-card reveal">
+      <div class="about-divider"></div>
+      <div class="about-person-role">Founder &amp; Principal Consultant</div>
+      <div class="about-person-name">Nikkhil R Rampuria</div>
+      <p>Eight years of building and running his own business — not theorising about growth, but executing it. Over that time, Nikkhil scaled revenue from <strong>₹25 Crore to ₹150 Crore</strong>, navigating the team challenges, market pressures, and operational complexity that come with a 6x expansion.</p>
+      <p>A graduate of <strong>Symbiosis</strong> with deep grounding in Economics, he brings both analytical rigour and the kind of commercial instinct that only comes from years of accountability to real outcomes. He founded NRR Consultancy because he recognised the same high-leverage patterns across businesses — and knew exactly how to act on them.</p>
+      <p>Nikkhil works directly with every client. No intermediaries, no templates — just clear thinking and decisive action.</p>
+      <div class="cred-pills">
+        <span>₹25Cr → ₹150Cr Growth</span>
+        <span>8 Years Founder Experience</span>
+        <span>Symbiosis Graduate</span>
+        <span>Economics</span>
+      </div>
+    </div>
+
+    <!-- Divya -->
+    <div class="about-card about-card-dark reveal reveal-delay-2">
+      <div class="about-divider"></div>
+      <div class="about-person-role">Partner</div>
+      <div class="about-person-name">Divya Rampuria</div>
+      <p>Divya brings financial markets expertise built across two of India's most respected institutions. As an <strong>Investment Advisor at Motilal Oswal</strong> and a <strong>Wealth Advisor at AUM Capital</strong>, she developed a precise understanding of capital allocation, portfolio strategy, and how financial decisions ripple through a business.</p>
+      <p>At NRR Consultancy, Divya adds a disciplined financial lens to every engagement — ensuring that strategic recommendations are grounded in sound economics, measurable return, and long-term value creation for the businesses we work with.</p>
+      <div class="cred-pills cred-pills-dark">
+        <span>Motilal Oswal — Investment Advisor</span>
+        <span>AUM Capital — Wealth Advisor</span>
+        <span>Capital Markets</span>
+        <span>Portfolio &amp; Wealth Strategy</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section id="clients">
+  <div class="sec-label reveal">Businesses We Serve</div>
+  <h2 class="sec-title reveal">Trusted by enterprises<br/>across industries.</h2>
+  <p class="sec-sub reveal">Hover each card to see how we work with them.</p>
+
+  <div class="clients-grid">
+
+    <!-- Miss Art Garments -->
+    <div class="flip-card reveal reveal-delay-1">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div>
+            <span class="client-tag">Fashion &amp; Garments</span>
+            <div class="client-name">Miss Art Garments</div>
+            <div class="client-industry">Garments manufacturer and retailer. Working with us on brand positioning, marketing efficiency, and team systems for production operations.</div>
+          </div>
+          <span class="client-hover-hint">Hover to see engagement →</span>
+        </div>
+        <div class="flip-back">
+          <div>
+            <span class="client-back-label">Our Engagement</span>
+            <div class="client-back-title">Miss Art Garments</div>
+            <div class="client-back-body">Helping build a consistent marketing presence, streamline production team communication, and integrate AI tools for faster content creation and inventory tracking.</div>
+          </div>
+          <div class="client-engagements">
+            <span class="engagement-pill">Marketing Efficiency</span>
+            <span class="engagement-pill">Team Management</span>
+            <span class="engagement-pill">AI Integration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MS Creation -->
+    <div class="flip-card reveal reveal-delay-2">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div>
+            <span class="client-tag">Creative Studio</span>
+            <div class="client-name">MS Creation</div>
+            <div class="client-industry">Creative production studio. Working with us on workflow automation, AI content systems, and building scalable creative operations.</div>
+          </div>
+          <span class="client-hover-hint">Hover to see engagement →</span>
+        </div>
+        <div class="flip-back">
+          <div>
+            <span class="client-back-label">Our Engagement</span>
+            <div class="client-back-title">MS Creation</div>
+            <div class="client-back-body">Designed and implemented an AI-first content workflow that cut production time significantly, while building team systems that allow the studio to take on more projects without burning out.</div>
+          </div>
+          <div class="client-engagements">
+            <span class="engagement-pill">AI Workflow Setup</span>
+            <span class="engagement-pill">Creative Ops</span>
+            <span class="engagement-pill">Business Advisory</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Siddharth Global -->
+    <div class="flip-card reveal reveal-delay-3">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div>
+            <span class="client-tag">Pharmaceutical Trading</span>
+            <div class="client-name">Siddharth Global</div>
+            <div class="client-industry">Antibiotic API trader, Mumbai. Importing bulk pharmaceutical ingredients from China and supplying to Indian pharma companies.</div>
+          </div>
+          <span class="client-hover-hint">Hover to see engagement →</span>
+        </div>
+        <div class="flip-back">
+          <div>
+            <span class="client-back-label">Our Engagement</span>
+            <div class="client-back-title">Siddharth Global</div>
+            <div class="client-back-body">Built a real-time market intelligence platform tracking forex rates, FDA shortages, and China procurement signals — giving the trading team a daily BUY/HOLD/WAIT recommendation for API imports.</div>
+          </div>
+          <div class="client-engagements">
+            <span class="engagement-pill">AI Market Intelligence</span>
+            <span class="engagement-pill">Procurement Advisory</span>
+            <span class="engagement-pill">Trade Signals System</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div>
+      <div class="sec-label reveal">Get In Touch</div>
+      <h2 class="sec-title reveal">Let's talk about<br/>your business.</h2>
+      <p class="sec-sub reveal">Every conversation starts with a no-obligation call. Reach out on any channel.</p>
+      <div class="contact-links reveal">
+        <a href="mailto:rampurianikhil@gmail.com" class="contact-link">
+          <div class="cl-icon">&#9993;</div>
+          <div><span class="cl-lbl">Email</span><span class="cl-val">rampurianikhil@gmail.com</span></div>
+        </a>
+        <a href="https://wa.me/917003170978" class="contact-link" target="_blank" rel="noopener">
+          <div class="cl-icon">&#128172;</div>
+          <div><span class="cl-lbl">WhatsApp</span><span class="cl-val">+91 70031 70978</span></div>
+        </a>
+        <a href="https://linkedin.com/in/nikkhilrampuria" class="contact-link" target="_blank" rel="noopener">
+          <div class="cl-icon" style="font-weight:800;font-size:13px;color:#c9a84c;">in</div>
+          <div><span class="cl-lbl">LinkedIn</span><span class="cl-val">Nikkhil R Rampuria</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="contact-form-box">
+        <h3>Send a Message</h3>
+        <form method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="34e29cc7-8bfc-4a53-821c-9e44691feb63" />
+          <input type="hidden" name="subject" value="New enquiry — NRR Consultancy" />
+          <input type="hidden" name="redirect" value="https://nikkhilrampuria.pages.dev/thankyou.html" />
+          <div class="form-row">
+            <div class="field"><label>Your Name</label><input type="text" name="name" placeholder="Full name" required /></div>
+            <div class="field"><label>Company</label><input type="text" name="company" placeholder="Company name" /></div>
+          </div>
+          <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@company.com" required /></div>
+          <div class="field">
+            <label>Service Area</label>
+            <select name="service">
+              <option value="" disabled selected>Select a service</option>
+              <option>Business Advisory</option>
+              <option>Team Management</option>
+              <option>AI Integration</option>
+              <option>Marketing Efficiency</option>
+              <option>The Believe Programme</option>
+              <option>Multiple / Not Sure</option>
+            </select>
+          </div>
+          <div class="field"><label>Your Situation</label><textarea name="message" placeholder="Describe the challenge you're facing..."></textarea></div>
+          <button type="submit" class="btn-send">Send Message &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/917003170978" target="_blank" rel="noopener" class="wa-float" title="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="28" height="28">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand">Nikkhil R Rampuria Consultancy</div>
+    <div class="footer-loc">Kolkata &amp; Mumbai, India</div>
+  </div>
+  <p>&copy; 2026 Nikkhil R Rampuria Consultancy. All rights reserved.</p>
+</footer>
+
+<script>
+/* ── THREE.JS SCENE ── */
+(function () {
+  if (!window.THREE) return;
+  const canvas = document.getElementById('three-canvas');
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.FogExp2(0x2a0d10, 0.06);
+
+  const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.z = 22;
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setClearColor(0x2a0d10, 1);
+
+  const shapes = [];
+
+  function rndRange(a, b) { return Math.random() * (b - a) + a; }
+  function rndPos() {
+    return [rndRange(-18, 18), rndRange(-12, 12), rndRange(-22, -6)];
+  }
+
+  // Icosahedra — subtle AI nodes
+  for (let i = 0; i < 4; i++) {
+    const geo = new THREE.IcosahedronGeometry(rndRange(0.5, 1.0), 0);
+    const mat = new THREE.MeshBasicMaterial({ color: 0xc9a84c, wireframe: true, transparent: true, opacity: rndRange(0.06, 0.14) });
+    const mesh = new THREE.Mesh(geo, mat);
+    mesh.position.set(...rndPos());
+    mesh._rx = rndRange(0.002, 0.006);
+    mesh._ry = rndRange(0.002, 0.007);
+    scene.add(mesh); shapes.push(mesh);
+  }
+
+  // Tori — very subtle
+  for (let i = 0; i < 3; i++) {
+    const geo = new THREE.TorusGeometry(rndRange(0.8, 1.6), 0.06, 8, 24);
+    const mat = new THREE.MeshBasicMaterial({ color: 0x8b2635, wireframe: true, transparent: true, opacity: rndRange(0.07, 0.14) });
+    const mesh = new THREE.Mesh(geo, mat);
+    mesh.position.set(...rndPos());
+    mesh._rx = rndRange(0.002, 0.006);
+    mesh._ry = rndRange(0.003, 0.008);
+    scene.add(mesh); shapes.push(mesh);
+  }
+
+  // Particles — fine and sparse
+  const pGeo = new THREE.BufferGeometry();
+  const pCount = 500;
+  const pPos = new Float32Array(pCount * 3);
+  for (let i = 0; i < pCount * 3; i++) pPos[i] = (Math.random() - 0.5) * 70;
+  pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+  const pMat = new THREE.PointsMaterial({ size: 0.03, color: 0xc9a84c, transparent: true, opacity: 0.22 });
+  const particles = new THREE.Points(pGeo, pMat);
+  scene.add(particles);
+
+  // Mouse parallax
+  let mx = 0, my = 0;
+  document.addEventListener('mousemove', e => {
+    mx = (e.clientX / window.innerWidth - 0.5) * 2;
+    my = -(e.clientY / window.innerHeight - 0.5) * 2;
+  });
+
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  // Only animate when hero is in view
+  let heroVisible = true;
+  const heroObserver = new IntersectionObserver(entries => {
+    heroVisible = entries[0].isIntersecting;
+  });
+  heroObserver.observe(document.querySelector('.hero'));
+
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!heroVisible) return;
+    shapes.forEach(m => { m.rotation.x += m._rx; m.rotation.y += m._ry; });
+    particles.rotation.y += 0.0004;
+    camera.position.x += (mx * 2 - camera.position.x) * 0.04;
+    camera.position.y += (my * 1.2 - camera.position.y) * 0.04;
+    camera.lookAt(0, 0, 0);
+    renderer.render(scene, camera);
+  }
+  animate();
+})();
+
+/* ── 3D TILT ON AI CARDS ── */
+document.querySelectorAll('.ai-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const x = e.clientX - r.left, y = e.clientY - r.top;
+    const rx = (y - r.height / 2) / 12;
+    const ry = (r.width / 2 - x) / 12;
+    card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) scale(1.03)`;
+    card.style.boxShadow = '0 24px 64px rgba(0,0,0,0.6)';
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+    card.style.boxShadow = '';
+  });
+});
+
+/* ── SCROLL REVEAL ── */
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+/* ── FORM — handled by Netlify directly ── */
+</script>
+</body>
+</html>

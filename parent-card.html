@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>For Parents | The Believe Programme</title>
+  <meta name="description" content="A structured one-on-one programme for students. Not tutoring, not career counselling — helping your child build the confidence to believe in themselves." />
+  <meta property="og:title" content="Your child is capable of more. Sometimes they just need to hear it from someone else." />
+  <meta property="og:description" content="A one-on-one programme for students. Building confidence and self-belief — structured sessions with Nikkhil R Rampuria, Kolkata & Mumbai." />
+  <meta property="og:url" content="https://nikkhilrampuria.pages.dev/parent-card" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 1.5rem;
+      background:
+        radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.07) 0%, transparent 60%),
+        radial-gradient(ellipse at 20% 80%, rgba(90,21,32,0.4) 0%, transparent 60%),
+        #1e0a0d;
+    }
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: linear-gradient(160deg, #2e1015 0%, #1e0a0d 100%);
+      border: 1px solid rgba(201,168,76,0.22);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.6);
+      position: relative;
+    }
+    .card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+    }
+
+    /* Header */
+    .card-header {
+      padding: 2rem 2rem 1.25rem;
+      position: relative;
+    }
+    .programme-banner {
+      background: linear-gradient(90deg, rgba(201,168,76,0.12), rgba(201,168,76,0.06));
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+      padding: 0.85rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .programme-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #c9a84c;
+      letter-spacing: 0.3px;
+    }
+    .programme-sub {
+      font-size: 0.72rem;
+      color: rgba(245,240,232,0.45);
+      letter-spacing: 0.3px;
+    }
+    .for-label {
+      font-size: 0.68rem; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase; color: rgba(201,168,76,0.55);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+    .headline {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #f5f0e8;
+      line-height: 1.3;
+    }
+    .headline em { font-style: italic; color: #c9a84c; }
+
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,76,0.15), transparent); margin: 0 2rem; }
+
+    /* What section */
+    .what-section { padding: 1.5rem 2rem; }
+    .what-label {
+      font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; color: rgba(201,168,76,0.5);
+      margin-bottom: 1rem;
+    }
+    .what-item {
+      display: flex; gap: 0.75rem; margin-bottom: 0.85rem;
+      align-items: flex-start;
+    }
+    .what-icon {
+      width: 28px; height: 28px; border-radius: 8px;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid rgba(201,168,76,0.2);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; font-size: 0.85rem;
+    }
+    .what-text { font-size: 0.88rem; color: rgba(245,240,232,0.65); line-height: 1.55; padding-top: 4px; }
+    .what-text strong { color: rgba(245,240,232,0.9); }
+
+    /* About Nikkhil strip */
+    .nikkhil-strip {
+      margin: 0 2rem 1.5rem;
+      background: rgba(201,168,76,0.07);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+    .nikkhil-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #c9a84c;
+      margin-bottom: 0.25rem;
+    }
+    .nikkhil-bio {
+      font-size: 0.78rem;
+      color: rgba(245,240,232,0.45);
+      line-height: 1.6;
+    }
+
+    /* Actions */
+    .actions { padding: 0 2rem 1.75rem; display: flex; flex-direction: column; gap: 0.7rem; }
+    .btn {
+      display: flex; align-items: center; justify-content: center;
+      gap: 0.6rem; padding: 0.85rem 1.25rem;
+      border-radius: 12px; font-family: 'Inter', sans-serif;
+      font-size: 0.88rem; font-weight: 600;
+      text-decoration: none; transition: all 0.2s;
+    }
+    .btn-wa { background: #25d366; color: #fff; }
+    .btn-wa:hover { background: #20bd5a; }
+    .btn-email { background: rgba(255,255,255,0.06); color: rgba(245,240,232,0.8); border: 1px solid rgba(255,255,255,0.1); font-size: 0.84rem; }
+    .btn-email:hover { background: rgba(255,255,255,0.1); }
+    .btn-learn { background: transparent; color: #c9a84c; border: 1px solid rgba(201,168,76,0.25); font-size: 0.82rem; }
+    .btn-learn:hover { background: rgba(201,168,76,0.07); }
+
+    /* Footer */
+    .card-footer {
+      padding: 0.9rem 2rem 1.25rem;
+      border-top: 1px solid rgba(201,168,76,0.08);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .footer-firm { font-size: 0.7rem; color: rgba(245,240,232,0.25); }
+    .footer-loc { font-size: 0.68rem; color: rgba(201,168,76,0.4); text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="programme-banner">
+      <div class="programme-name">The Believe Programme</div>
+      <div class="programme-sub">A one-on-one confidence programme for students · Kolkata &amp; Mumbai</div>
+    </div>
+    <div class="card-header">
+      <span class="for-label">For Parents</span>
+      <div class="headline">
+        Your child is capable of more.<br/>Sometimes they just need to hear it from <em>someone else.</em>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="what-section">
+      <div class="what-label">What this programme does</div>
+
+      <div class="what-item">
+        <div class="what-icon">🎯</div>
+        <div class="what-text"><strong>Not career advice.</strong> One-on-one sessions focused on building confidence and self-belief — the thing most students actually lack.</div>
+      </div>
+      <div class="what-item">
+        <div class="what-icon">🗣️</div>
+        <div class="what-text"><strong>Honest conversations</strong> your child may not have with you or their teachers — in a safe, judgment-free space.</div>
+      </div>
+      <div class="what-item">
+        <div class="what-icon">📐</div>
+        <div class="what-text"><strong>Structured programme</strong> — 3 or 5 sessions. Each one builds on the last. Clear outcome: a student who believes in themselves.</div>
+      </div>
+      <div class="what-item">
+        <div class="what-icon">📍</div>
+        <div class="what-text">Available in <strong>Kolkata & Mumbai.</strong> Sessions can be in-person or online.</div>
+      </div>
+    </div>
+
+    <div class="nikkhil-strip">
+      <div class="nikkhil-name">Nikkhil R Rampuria</div>
+      <div class="nikkhil-bio">8 years in business. Scaled ₹25Cr → ₹150Cr. Founder, NRR Consultancy. He knows what belief does — and what the lack of it costs.</div>
+    </div>
+
+    <div class="actions">
+      <a href="https://wa.me/917003170978?text=Hi%20Nikkhil%2C%20I%20am%20a%20parent%20and%20I%27d%20like%20to%20know%20more%20about%20the%20The%20Believe%20Programme%20for%20my%20child." class="btn btn-wa" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp to enquire
+      </a>
+      <a href="mailto:rampurianikhil@gmail.com?subject=The%20Believe%20Programme%20Enquiry&body=Hi%20Nikkhil%2C%20I%20am%20a%20parent%20interested%20in%20the%20The%20Believe%20Programme%20for%20my%20child." class="btn btn-email">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Send an email
+      </a>
+      <a href="/young-leaders.html" class="btn btn-learn">Read the full programme details →</a>
+    </div>
+
+    <div class="card-footer">
+      <div class="footer-firm">NRR Consultancy<br/>nikkhilrampuria.pages.dev</div>
+      <div class="footer-loc">Kolkata &<br/>Mumbai</div>
+    </div>
+  </div>
+</body>
+</html>
